@@ -9,10 +9,10 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-4 py-10 md:py-20">
         <div className="h-0.5 w-full bg-white dark:bg-gray-700"></div>
         <div className="flex flex-col space-y-4 md:space-y-0 md:flex-row justify-between items-center md:items-center mt-8">
-          <div>
+          <div className="text-gray-800 dark:text-gray-400">
             <p>Created with React/Next.js</p>
           </div>
-          <div>
+          <div className="text-gray-800 dark:text-gray-400">
             <div>
               Made with love{" "}
               <FontAwesomeIcon icon={faHeart} spin color={"red"} /> by
