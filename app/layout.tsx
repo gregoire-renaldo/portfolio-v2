@@ -27,10 +27,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" suppressHydrationWarning>
-      <body className="antialiased">
+      <body className="antialiased bg-gray-900 text-white">
         <ThemeProvider>
           <Navbar />
-          <main className="dark:bg-gray-800 w-full">{children}</main>
+          <main className="w-full">{children}</main>
           <Footer />
         </ThemeProvider>
       </body>

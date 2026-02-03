@@ -7,47 +7,63 @@ interface ProjectCardProps {
   imgUrl: string | string[];
   number: string;
   type?: string;
+  stack?: string[];
 }
 
-export const ProjectCard = ({ title, link, imgUrl, number, type }: ProjectCardProps) => {
+export const ProjectCard = ({ title, link, imgUrl, number, type, stack }: ProjectCardProps) => {
   const isMobile = type === "mobile";
   
   return (
     <a
       href={link}
-      className={`w-full block shadow-2xl ${isMobile ? 'bg-gray-200 dark:bg-gray-800 rounded' : ''}`}
+      className={`w-full block shadow-2xl bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden group`}
       target="_blank"
       rel="noopener noreferrer"
     >
-      <div className={`rounded relative overflow-hidden ${isMobile ? 'p-4 md:p-8 flex justify-center gap-4' : ''}`}>
+      <div className="p-6">
+        <div className="flex justify-between items-start mb-4">
+          <div className="flex flex-col gap-2">
+            <h1 className="text-gray-900 dark:text-gray-100 font-bold text-2xl">
+              {title}
+            </h1>
+            {stack && (
+              <div className="flex flex-wrap gap-2">
+                {stack.map((item, idx) => (
+                  <span key={idx} className="bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 text-xs font-semibold px-2 py-0.5 rounded border border-blue-200 dark:border-blue-800">
+                    {item}
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+          <span className="text-gray-400 dark:text-gray-600 font-bold text-3xl opacity-50">
+            {number.length === 1 ? "0" + number : number}
+          </span>
+        </div>
+      </div>
+
+      <div className={`relative overflow-hidden ${isMobile ? 'p-6 flex justify-center gap-4' : 'p-4 h-80'}`}>
         {isMobile && Array.isArray(imgUrl) ? (
           <div className="flex justify-center gap-4 w-full">
             {imgUrl.map((url, idx) => (
-              <div key={idx} className="h-72 md:h-96 w-auto overflow-hidden rounded-lg shadow-lg">
+              <div key={idx} className="h-64 md:h-80 w-auto overflow-hidden rounded-lg shadow-lg">
                  <img
                   src={url}
                   alt={title}
-                  className="transform hover:scale-110 transition duration-2000 ease-out object-contain h-full"
+                  className="transform group-hover:scale-105 transition duration-500 ease-out object-contain h-full"
                 />
               </div>
             ))}
           </div>
         ) : (
-          <div className="h-72 object-cover">
+          <div className="h-full w-full overflow-hidden rounded-lg shadow-md border border-gray-200 dark:border-gray-700">
             <img
               src={Array.isArray(imgUrl) ? imgUrl[0] : imgUrl}
               alt={title}
-              className="transform hover:scale-125 transition duration-2000 ease-out object-cover h-full w-full"
+              className="transform group-hover:scale-105 transition duration-500 ease-out object-cover h-full w-full"
             />
           </div>
         )}
-        
-        <h1 className="absolute top-10 left-10 text-gray-50 font-bold text-xl bg-red-500 rounded-md px-2">
-          {title}
-        </h1>
-        <h1 className="absolute bottom-10 left-10 text-gray-50 font-bold text-xl">
-          {number.length === 1 ? "0" + number : number}
-        </h1>
       </div>
     </a>
   );
@@ -72,6 +88,7 @@ export default function Projects() {
               imgUrl={proj.imgUrl}
               number={`${idx + 1}`}
               type={proj.type}
+              stack={proj.stack}
             />
           ))}
         </div>

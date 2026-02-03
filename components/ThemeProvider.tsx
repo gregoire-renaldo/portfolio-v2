@@ -5,7 +5,7 @@ import { ReactNode } from "react";
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   return (
-    <NextThemesProvider defaultTheme="light" attribute="class">
+    <NextThemesProvider forcedTheme="dark" attribute="class">
       {children}
     </NextThemesProvider>
   );
