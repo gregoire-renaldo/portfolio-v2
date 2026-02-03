@@ -25,7 +25,7 @@ const ExperienceCard = ({
       <a href={companyLink} className="text-gray-700 dark:text-gray-400">
         {company}
       </a>
-      <p className="text-gray-600 dark:text-gray-400 my-2">{desc}</p>
+      <p className="text-gray-600 dark:text-gray-300 my-2">{desc}</p>
     </div>
   );
 };

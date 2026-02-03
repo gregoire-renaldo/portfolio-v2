@@ -9,10 +9,10 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-4 py-10 md:py-20">
         <div className="h-0.5 w-full bg-white dark:bg-gray-700"></div>
         <div className="flex flex-col space-y-4 md:space-y-0 md:flex-row justify-between items-center md:items-center mt-8">
-          <div className="text-gray-800 dark:text-gray-400">
+          <div className="text-gray-800 dark:text-gray-300">
             <p>Created with React/Next.js</p>
           </div>
-          <div className="text-gray-800 dark:text-gray-400">
+          <div className="text-gray-800 dark:text-gray-300">
             <div>
               Made with love{" "}
               <FontAwesomeIcon icon={faHeart} spin color={"red"} /> by
@@ -31,7 +31,7 @@ export default function Footer() {
           <div className="space-x-4 flex flex-row items-center">
             <a
               href={userData.socialLinks.linkedin}
-              className="text-base font-normal text-gray-600 dark:text-gray-300 hover:scale-125 ease-in duration-300"
+              className="text-base font-normal text-gray-600 dark:text-gray-200 hover:scale-125 ease-in duration-300"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"

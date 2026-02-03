@@ -9,34 +9,40 @@ const userData = {
   projects: [
     {
       title: "Filou",
-      link: "https://www.monfilou.fr/",
+      link: "#",
       imgUrl: ["/filou-2.png", "/filou-1.png"],
       type: "mobile",
+      stack: ["React Native", "Expo", "Flask", "Python"],
     },
     {
       title: "MavilleMonShopping",
-      link: "https://www.mavillemonshopping.fr/",
+      link: "#",
       imgUrl: "/mavillemonshopping.png",
+      stack: ["Ruby on Rails", "Hotwire", "Stimulus", "Elasticsearch"],
     },
     {
       title: "Medtandem",
       link: "https://www.medtandem.com/fr/",
       imgUrl: "/medtandem.png",
+      stack: ["Ruby on Rails"],
     },
     {
       title: "Itiniraires Vignobles",
       link: "https://www.itineraires-vignobles.fr/",
       imgUrl: "/itiniraires-vignobles.png",
+      stack: ["Joomla"],
     },
     {
       title: "API Bublle - Slack",
       link: "#",
       imgUrl: "/api-bubble-slack.png",
+      stack: ["Node.js", "Express"],
     },
     {
       title: "Site Charlote Vrain - Psychologue",
       link: "https://www.psychologue-bordeaux-charlotte-vrain.com/",
       imgUrl: "/charlotte-vrain-psychologue.png",
+      stack: ["Wordpress"],
     },
   ],
   about: {
