@@ -9,7 +9,7 @@ const userData = {
   projects: [
     {
       title: "Filou",
-      link: "#",
+      link: "https://gregoire-renaldo.github.io/filou_landing/",
       imgUrl: ["/filou-2.png", "/filou-1.png"],
       type: "mobile",
       stack: ["React Native", "Expo", "Flask", "Python"],
